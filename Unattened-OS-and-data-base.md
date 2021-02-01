@@ -1,0 +1,1 @@
+I intend to create a database with words and meanings I have perverted from one or two languages to my own by the laws of dialect and language. I plan on building a lexicon full of new apps and OS functionality that go with this dialect.
